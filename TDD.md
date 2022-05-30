@@ -1,6 +1,6 @@
-tdd 개요 - (교육자료)[https://github.ecodesamsung.com/Best-Reviewer-3-17/SHARED]
-
-google tdd
+tdd 개요 - [교육자료](https://github.ecodesamsung.com/Best-Reviewer-3-17/SHARED)
+(google tdd)[https://google.github.io/googletest/]
+(google TDD git)[https://github.com/google/googletest]
 
 많이 쓰는것들. 
 test -unit test
