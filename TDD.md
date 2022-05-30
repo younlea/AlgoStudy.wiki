@@ -1,4 +1,4 @@
-tdd 개요 - [https://github.ecodesamsung.com/Best-Reviewer-3-17/SHARED]
+tdd 개요 - (교육자료)[https://github.ecodesamsung.com/Best-Reviewer-3-17/SHARED]
 
 google tdd
 
